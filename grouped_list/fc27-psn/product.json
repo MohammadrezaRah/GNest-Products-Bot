@@ -1,0 +1,65 @@
+{
+    "base_slug": "fc27-psn",
+    "title": "EA SPORTS FC™ 27",
+    "description": "",
+    "image": "https://game-nest.ir/uploads/products/c851de.jfif",
+    "local_image": "grouped_list/fc27-psn/image.jfif",
+    "features": {
+        "ریجن": "یک/آمریکا",
+        "اختصاصی": ""
+    },
+    "variants_count": 4,
+    "variants": [
+        {
+            "id": 179524928,
+            "slug": "fc27-psn-z2-ps4",
+            "title": "ظرفیت دوم PS4 (Standard)",
+            "url": "https://game-nest.ir/fc27-psn-z2-ps4",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 1130000
+                }
+            ]
+        },
+        {
+            "id": 179524915,
+            "slug": "fc27-psn-z2-ps5",
+            "title": "ظرفیت دوم PS5 (Standard)",
+            "url": "https://game-nest.ir/fc27-psn-z2-ps5",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 6500000
+                }
+            ]
+        },
+        {
+            "id": 179524903,
+            "slug": "fc27-psn-z3",
+            "title": "ظرفیت‌سوم (Standard)",
+            "url": "https://game-nest.ir/fc27-psn-z3",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 2500000
+                }
+            ]
+        },
+        {
+            "id": 179524929,
+            "slug": "fc27-u-psn-z3",
+            "title": "ظرفیت‌سوم (Ultimate)",
+            "url": "https://game-nest.ir/fc27-u-psn-z3",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 4500000
+                }
+            ]
+        }
+    ],
+    "posted": true,
+    "message_id": 151,
+    "last_sent": "2026-12-13T12:51:32.902386+00:00"
+}

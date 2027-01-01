@@ -1,0 +1,41 @@
+{
+    "base_slug": "doometernal-psn",
+    "title": "Doom Eternal",
+    "description": "",
+    "image": "https://game-nest.ir/uploads/products/fa78a7.webp",
+    "local_image": "grouped_list/doometernal-psn/image.webp",
+    "features": {
+        "ادیشن": "استاندارد",
+        "ریجن": "یک/آمریکا"
+    },
+    "variants_count": 2,
+    "variants": [
+        {
+            "id": 178650600,
+            "slug": "doometernal-psn-z2-ps5",
+            "title": "ظرفیت دوم PS5",
+            "url": "https://game-nest.ir/doometernal-psn-z2-ps5",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 1300000
+                }
+            ]
+        },
+        {
+            "id": 178650601,
+            "slug": "doometernal-psn-z3",
+            "title": "ظرفیت‌سوم",
+            "url": "https://game-nest.ir/doometernal-psn-z3",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 600000
+                }
+            ]
+        }
+    ],
+    "posted": true,
+    "message_id": 147,
+    "last_sent": "2026-12-13T12:51:26.599401+00:00"
+}

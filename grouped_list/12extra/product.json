@@ -1,0 +1,65 @@
+{
+    "base_slug": "12extra",
+    "title": "پلی استیشن پلاس اکسترا 12 ماهه",
+    "description": "",
+    "image": "https://game-nest.ir/uploads/products/47225b.png",
+    "local_image": "grouped_list/12extra/image.png",
+    "features": {
+        "سطح": "اکسترا",
+        "ریجن": "دو/اروپا"
+    },
+    "variants_count": 4,
+    "variants": [
+        {
+            "id": 177007653,
+            "slug": "12extra-z2-ps4",
+            "title": "ظرفیت دوم اختصاصی PS4",
+            "url": "https://game-nest.ir/12extra-z2-ps4",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 1200000
+                }
+            ]
+        },
+        {
+            "id": 179372822,
+            "slug": "12extra-z2-ps5-2",
+            "title": "ظرفیت دوم اشتراکی PS5",
+            "url": "https://game-nest.ir/12extra-z2-ps5-2",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 10800000
+                }
+            ]
+        },
+        {
+            "id": 177007647,
+            "slug": "12extra-z2-ps5",
+            "title": "ظرفیت دوم اختصاصی PS5",
+            "url": "https://game-nest.ir/12extra-z2-ps5",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 17934000
+                }
+            ]
+        },
+        {
+            "id": 177007655,
+            "slug": "12extra-z3",
+            "title": "ظرفیت‌سوم اختصاصی",
+            "url": "https://game-nest.ir/12extra-z3",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 3500000
+                }
+            ]
+        }
+    ],
+    "posted": true,
+    "message_id": 149,
+    "last_sent": "2026-12-13T12:51:29.905146+00:00"
+}

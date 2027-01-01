@@ -1,0 +1,30 @@
+{
+    "base_slug": "h-mountain-psn",
+    "title": "Horizon: Call of the Mountain™",
+    "description": "توجه !!! این بازی برای اجرا نیازمند به PS VR میباشد!",
+    "image": "https://game-nest.ir/uploads/products/1f3f63.png",
+    "local_image": "grouped_list/h-mountain-psn/image.png",
+    "features": {
+        "ادیشن": "استاندارد",
+        "ریجن": "یک/آمریکا",
+        "نیازمندی ها": "PS VR"
+    },
+    "variants_count": 1,
+    "variants": [
+        {
+            "id": 177106654,
+            "slug": "h-mountain-psn-z1",
+            "title": "ظرفیت اول PS5",
+            "url": "https://game-nest.ir/h-mountain-psn-z1",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 400000
+                }
+            ]
+        }
+    ],
+    "posted": true,
+    "message_id": 148,
+    "last_sent": "2026-12-13T12:51:28.126038+00:00"
+}

@@ -1,0 +1,54 @@
+{
+    "base_slug": "12essen",
+    "title": "پلی استیشن پلاس اسنشال 12 ماهه",
+    "description": "",
+    "image": "https://game-nest.ir/uploads/products/ebb314.png",
+    "local_image": "grouped_list/12essen/image.png",
+    "features": {
+        "سطح": "اسنشال",
+        "ریجن": "دو/اروپا",
+        "اختصاصی": ""
+    },
+    "variants_count": 3,
+    "variants": [
+        {
+            "id": 179259856,
+            "slug": "12essen-z2-ps4",
+            "title": "ظرفیت دوم PS4",
+            "url": "https://game-nest.ir/12essen-z2-ps4",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 850000
+                }
+            ]
+        },
+        {
+            "id": 177679132,
+            "slug": "12essen-z2-ps5",
+            "title": "ظرفیت دوم PS5",
+            "url": "https://game-nest.ir/12essen-z2-ps5",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 7900000
+                }
+            ]
+        },
+        {
+            "id": 177679133,
+            "slug": "12essen-z3",
+            "title": "ظرفیت‌سوم",
+            "url": "https://game-nest.ir/12essen-z3",
+            "options": [
+                {
+                    "title": "primary",
+                    "price": 2500000
+                }
+            ]
+        }
+    ],
+    "posted": false,
+    "message_id": 146,
+    "last_sent": "2026-12-13T12:51:24.293990+00:00"
+}
